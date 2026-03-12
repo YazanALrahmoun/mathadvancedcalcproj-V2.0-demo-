@@ -1,0 +1,85 @@
+/*jzor.css*/
+body {
+padding: 10px;
+
+}
+
+.TOY {
+
+margin-left: 25px;  
+
+}
+
+#number1{
+
+    width: 38px;
+    height: 45px;
+
+}
+
+.Type-dos{
+
+   display: flex;
+
+}
+
+.H:hover{
+  background-color: red;
+  color: white;
+  
+
+}
+
+.H {
+ width: 16rem;
+
+}
+
+#io {
+
+  width: 38px;
+    height: 45px;
+
+}
+
+#zzz {
+  min-width: 1rem;
+ max-width: 16rem;
+ width: 16rem;
+ margin: 20px;
+ margin-top: 0px;
+}
+
+#zzz:hover {
+
+   background-color: red;
+  color: white;
+   
+}
+
+.Zo { 
+
+  margin-left: 25px;
+
+}
+
+#cree:hover{
+background-color: red;
+color: white;
+
+}
+
+#NSo {
+
+    min-width: 1rem;
+ max-width: 16rem;
+ width: 16rem;
+ margin: 5px;
+ margin-top: 0px;
+}
+
+#NSo:hover { 
+  background-color: red;
+color: white;
+
+}

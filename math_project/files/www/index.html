@@ -1,0 +1,97 @@
+<!--welcome.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap" rel="stylesheet">
+    <style>
+     
+
+     body {
+    background-color: black;
+    font-family: "BBH Bogle", sans-serif;
+    margin: 0; /* ضروري عشان ما يطلع فراغات بيضاء */
+    overflow-x: hidden; /* عشان نمنع السكرول العرضي */
+ }
+
+ .f, .s, .t {
+    position: relative;
+ }
+
+ .s, .t {
+    z-index: 1;
+    /* صغرنا الحجم من 200 لـ 100 عشان يناسب عرض الجوال */
+    width: 100px; 
+    height: 100px;
+    border-radius: 50%; /* أفضل من 200px لضمان الدائرة */
+    background-color: transparent;
+ }
+
+ .f {
+    z-index: 20;
+    color: white;
+    padding-top: 20px;
+    /* الـ 200px كتير كبيرة، هيك بتصير متناسبة أكتر */
+    font-size: 80px; 
+    padding-left: 20px; /* لغينا الـ 400px لأنها رح تطلعه برا الشاشة */
+    text-shadow: 3px 3px 3px greenyellow;
+ }
+
+ .s {
+    background-color: rgb(251, 3, 44);
+    /* صغرنا الـ Spread تبع الـ Shadow */
+    box-shadow: 5px 20px 30px 10px blue; 
+ }
+
+ .g {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-left: 40px;
+    box-shadow: -30px 20px 5px white;
+ }
+
+ .t {
+    background-color: green;
+    box-shadow: 10px -8px 15px rgb(0, 255, 98);
+    margin-left: 20px; /* قللنا المسافة عشان ما يهرب العنصر */
+ }
+
+ .hello {
+    color: white;
+ }
+
+ div {
+    display: flex;
+    flex-wrap: wrap; /* عشان إذا العناصر كترت تنزل سطر جديد وما تخرب */
+    justify-content: center; /* بيخلي العناصر بنص الشاشة */
+ }
+
+ .a {
+    margin-left: 20px; /* بدل الـ 150px */
+ }
+
+    </style>
+    
+</head>
+<body>  
+          
+   
+  <div class="s" id="s"></div>
+       <div style="display: flex; margin-left: 40px;"><div class="f" id="f" >welcome</div> <div class="g"></div></div>
+      
+       <div><div class="t" id="t"></div><div class="a"><a href="./math.html" target="_parent" >go to the web site</a></div></div>
+         
+       <script>
+      
+      
+          
+            
+
+       </script>
+</body>
+</html>

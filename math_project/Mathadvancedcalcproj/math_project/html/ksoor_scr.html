@@ -1,0 +1,239 @@
+<!--ksoor_scr.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /*blue , rgb(6, 132, 174) , rgb(0, 191, 255) , snow*/
+       body { 
+        background-image: linear-gradient(to right , snow , snow , rgb(0, 191, 255) , rgb(6, 132, 174) , blue , black   );
+         font-family: "Reem Kufi", sans-serif;
+
+       }
+
+       #C1,#C2{
+        font-family: "Tajawal", sans-serif;
+        width: 220px;
+        border: 1px black solid;
+        border-radius: 20px;
+        padding: 10px;
+        display: none;
+       } 
+       .ps {font-family: "Tajawal", sans-serif;
+        width: 220px;
+        border: 1px black solid;
+        border-radius: 20px;
+        padding: 10px;}
+        
+        .pst {
+           font-size: 15px;
+           font-family: "Tajawal", sans-serif;
+           margin-right: 20px ;
+        }
+    
+      #T,.S {
+        
+         border-left-width: 0px;
+         border-bottom-width: 4px;
+         border-right-width: 4px;
+         border-top-width: 4px; 
+         border-style: dashed;
+         padding: 10px;
+         width: 450px;
+         padding-left: 3px;
+
+      }
+
+      .TS {
+
+        border-left-width: 0px;
+         border-bottom-width: 4px;
+         border-right-width: 4px;
+         border-top-width: 4px; 
+         border-style: dashed;
+         padding: 10px;
+         width: 450px;
+         padding-left: 3px;
+         display: flex;
+         margin-top: 30px;
+
+      }
+
+      #T,#S{
+        display: flex;
+
+      }
+
+      .S {
+        margin-top: 30px;
+
+      }
+
+      #Y {
+ 
+        margin-right: 10px;
+         
+      }
+
+      #caltype {
+       
+         width: 30px;
+         height: 30px;
+         margin-top: 10px;
+         margin-right: 10px;
+         font-size: 20px;
+
+      }
+
+      .unsee {
+          display: none;
+
+      }
+
+      #arr_about,#arr_help,h1 {
+        user-select: none;
+        -webkit-user-select: none; /* for Safari */
+        -ms-user-select: none;    /* for IE/Edge */
+
+      }
+
+      #en {width: 70px;}
+
+      #calnut,#sor,#idos {font-family: "Tajawal", sans-serif; background-color: transparent; border: solid , 1px , black;  }
+      #calnut:hover , #sor:hover , #idos:hover {color: white; background-color: red;}
+      
+      .number{
+        height: 30px;
+        margin-top: 20px;
+        margin-right: 5px;
+        width: 30px;
+         
+      }
+
+      .fff {
+
+        width: 50px;
+
+      }
+
+      .oS {
+            width: 34px;
+            height: 200%;
+            /*background-color: transparent;
+            border: 1px transparent solid;*/
+            margin-left: 5px; margin-top: 20px;
+
+      }
+
+      .NumeOOS {
+        width: 30px;
+        height: 50px;
+         
+      }
+
+
+
+    </style>
+</head>
+<body>
+     <p class="ps">الكسور العادية</p>
+    <div id="S">
+        <div  id="T"class="T">
+            <div id="Y">
+                <input id="in1f1"  type="number">
+                 <hr>
+                <input id="in1f2"  type="number">
+               </div>
+               <input  id="caltype" type="text">
+               <div>
+               <input id="in2f1" type="number">
+               <hr>
+               <input id="in2f2" type="number">
+               
+               </div>
+               <div style="display: block;"><div id="en"><button id="calnut">حساب</button><h3>=</h3> </div> <div><h1 id="in3f1"></h1></div></div>
+               
+        </div>
+        
+    </div>
+        <p class="ps">تحويل من المركب الى العادي</p>
+       <div class="TS">
+            <div style="display: flex;">
+            <input type="number" id="A" class="number">
+            <div> <input type="number" id="b" class="fff">  <hr class="fff"> <input id="c" type="number" class="fff" > </div>
+            <div style="display: block; padding-left: 60px; margin-left: 10px;"><div><button id="sor">حساب</button> </div><div><p class="pst">الكسر العادي =</p></div> </div>
+            </div>
+             <div>
+               <p class="pst" id="f1"></p>
+               <hr class="fff">
+               <p class="pst" id="f2"></p>
+
+             </div>
+           
+      
+       </div>
+           <p class="ps">تحويل من المركب الى عادي</p>
+       <div class="S" style="display: flex;">
+
+        <div style="display: block; ">
+          <div style="display: flex;"> <p>اوس →</p> <input type="number" class="oS" id="f3"></div>
+          <div><input type="number" class="NumeOOS" id="f4"></div>
+         </div>
+         
+         <div style="display: block; margin-left: 20px;">
+            <div><button id="idos">حساب</button></div>
+             <div><h1>=</h1></div>
+         </div>
+          <h1 style="padding-top: 23px;" id="OSint"></h1>
+ 
+       </div>
+
+    
+
+         
+    <div>
+        <button class="unsee" id="help">trail</button>
+     <label style="display: flex;" for="help"><h2 id="arr_help" >↓</h2><h1>المساعدة</h1></label>  
+     <div id="C1">
+        <p></p>يمكنك في الخانات الاتية كتب -1
+            كسور ففي الطرف الأيمن
+            يوجد خانتان فيهما اكتب
+            الكسر 1 وفي اليسار
+            نفس الامر اما في الوسط
+             اكتب +او - او * × او % او ÷
+             ,
+             2- اكتب كسر مركب و اترك علينا 
+             تحويله الى كسر عادي
+        </p>
+
+     </div>    
+         <button class="unsee" id="about tool">trail2</button>
+     <label style="display: flex;" for="about tool"><h2 id="arr_about">↓</h2><h1>معلومات عن الأدوات الموجودة</h1></label>
+      <div id="C2" class="V">
+        1-تساعدك هذه الادوات في تسريع عملية دراسة مادة الريضيات
+      2-هي ادوات موجهة لجمع و طرح و الخ على الكسور
+      </div>
+      
+   
+    <p></p>
+    
+    <div>
+      <script src="../javascript/ksoor.js">
+       
+       
+
+      </script>
+    </div>
+    
+</body>
+</html>

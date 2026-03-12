@@ -1,0 +1,34 @@
+
+/*style.css*/
+body {background-color: black ;   font-family: "Reem Kufi", sans-serif;
+    direction: rtl; color: white; display: flexbox; width: 1000px; height: 1000px;
+    
+}
+
+.color-switcher {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #000;
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 50px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: 0.4s;
+    /* توهج خفيف بيشبه شغلك */
+    box-shadow: 0 0 15px greenyellow;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+.color-switcher:active {
+    transform: scale(0.9); /* حركة ضغطة الزر */
+}
+
+    h1 { 
+        color: white;
+
+    }
+    p {color: white;}
+    h2{color: white;}
+    h3{color: white;}

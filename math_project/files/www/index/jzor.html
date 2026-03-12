@@ -1,0 +1,91 @@
+<!--jzor.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../asset/jzor.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+     <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+ ما الفرق بين الجذر الدقيق و غير الدقيق
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">ما الفرق بين الجذر العشري و غير العشري </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+       الجذرالعشري : فيه فواصل و يستوعب اي رقم
+        الجذر غير العشري : ليس فيه فواصل ولا يتستوعب اي رقم مثال 8 عكس الجذر العشري 
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    <div class="card border-info mb-3"  style="width: 18rem; margin-top: 14px; max-width: 50rem; min-width: 18rem;">
+  <div class="card-header">حساب الجذر لعشري</div>
+  <div class="card-body">
+      <div class="Type-dos">
+        <input id="number1" type="number">
+        <h1 class="TOY">=</h1>
+        <h1 id="res1" style="margin-left: 20px;"></h1>
+      </div>
+      <button class="H" id="H">حساب</button>
+      </div>
+      
+
+     </div>
+       
+     <!--not ACH-->
+      
+      <div class="card border-primary mb-3" style="max-width: 18rem;">
+  <div class="card-header">حساب الجذر غير العشري</div>
+  <div class="card-body" style="display: flex;">
+    <input id="io" type="number">
+     <h1 class="Zo">=</h1>
+     <h1 id="TYPE"></h1>
+  </div>
+  <div>
+    <button id="zzz">حساب</button>
+  </div>
+  
+ 
+</div>
+<div class="card text-bg-warning mb-3" style="max-width: 18rem;">
+  <div class="card-header">اختيار جذر عشوائي غير صم</div>
+
+  <div class="card-body"> 
+    <button  id="NSo">حساب</button>
+    <h2>الجذر</h2>
+    <h1 id="جذر"></h1>
+  </div>
+  </div>
+
+
+
+<!--end not ACH-->
+        
+        <!--here is the import--><div>
+        <script src="../javascript/jzor.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </div>
+    
+    
+
+</body>
+</html>

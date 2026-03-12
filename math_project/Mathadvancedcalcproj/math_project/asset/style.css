@@ -1,0 +1,12 @@
+
+/*style.css*/
+body {background-color: black ;   font-family: "Reem Kufi", sans-serif;
+    direction: rtl; color: white; display: flexbox; width: 1000px; height: 1000px;}
+
+    h1 { 
+        color: white;
+
+    }
+    p {color: white;}
+    h2{color: white;}
+    h3{color: white;}
